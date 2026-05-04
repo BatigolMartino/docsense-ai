@@ -43,12 +43,12 @@ const containerVariants = {
             staggerChildren: 0.15
         }
     }
-};
+} as const;
 
 const cardVariants = {
     hidden: { opacity: 0, y: 30 },
     show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 24 } }
-};
+} as const;
 
 const listContainerVariants = {
     hidden: { opacity: 0 },
@@ -56,12 +56,12 @@ const listContainerVariants = {
         opacity: 1,
         transition: { staggerChildren: 0.1 }
     }
-};
+} as const;
 
 const listItemVariants = {
     hidden: { opacity: 0, x: -20 },
     show: { opacity: 1, x: 0 }
-};
+} as const;
 
 function AnimatedCounter({ value }: { value: number }) {
     const [count, setCount] = useState(0);
@@ -133,7 +133,7 @@ export function ResultsDashboard({ data }: ResultsDashboardProps) {
             <motion.div 
                 variants={cardVariants}
                 whileHover={{ scale: 1.01, rotateX: 2, rotateY: -1, zIndex: 10 }}
-                transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                transition={{ type: "spring", stiffness: 400, damping: 30 } as const}
                 style={{ transformStyle: "preserve-3d", perspective: 1000 }}
                 className="glass-card rounded-3xl p-8 flex flex-col relative overflow-hidden group"
             >
@@ -158,7 +158,7 @@ export function ResultsDashboard({ data }: ResultsDashboardProps) {
             <motion.div 
                 variants={cardVariants}
                 whileHover={{ scale: 1.01, rotateX: 2, rotateY: 1, zIndex: 10 }}
-                transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                transition={{ type: "spring", stiffness: 400, damping: 30 } as const}
                 style={{ transformStyle: "preserve-3d", perspective: 1000 }}
                 className="glass-card rounded-3xl p-8 flex flex-col relative overflow-hidden group"
             >
@@ -187,7 +187,7 @@ export function ResultsDashboard({ data }: ResultsDashboardProps) {
             <motion.div 
                 variants={cardVariants}
                 whileHover={{ scale: 1.01, rotateX: -2, rotateY: -1, zIndex: 10 }}
-                transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                transition={{ type: "spring", stiffness: 400, damping: 30 } as const}
                 style={{ transformStyle: "preserve-3d", perspective: 1000 }}
                 className="glass-card rounded-3xl p-8 flex flex-col relative overflow-hidden group"
             >
@@ -247,7 +247,7 @@ export function ResultsDashboard({ data }: ResultsDashboardProps) {
             <motion.div 
                 variants={cardVariants}
                 whileHover={{ scale: 1.01, rotateX: -2, rotateY: 1, zIndex: 10 }}
-                transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                transition={{ type: "spring", stiffness: 400, damping: 30 } as const}
                 style={{ transformStyle: "preserve-3d", perspective: 1000 }}
                 className="glass-card rounded-3xl p-8 flex flex-col relative overflow-hidden group"
             >
